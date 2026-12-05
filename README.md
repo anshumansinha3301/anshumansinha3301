@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Anshuman Sinha</h1>
 
 <h3 align="center">
-Data Scientist | Developer @TCS | Amity University
+Data Scientist | Software Engineer @TCS | Amity University
 </h3>
 
 ---
